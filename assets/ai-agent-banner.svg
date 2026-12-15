@@ -1,72 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" role="img" aria-labelledby="title desc">
   <title id="title">AI_AGENT — Intelligence in motion</title>
-  <desc id="desc">A dark, luminous banner with the AI_AGENT logo, drifting connected particles, and the words Intelligence in motion.</desc>
+  <desc id="desc">A high-resolution animated banner with the AI_AGENT logo and a luminous 3D-style sphere with rotating latitude lines and orbital particles.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#11162a" />
-      <stop offset=".55" stop-color="#080b16" />
-      <stop offset="1" stop-color="#101b2a" />
+      <stop offset=".52" stop-color="#080b16" />
+      <stop offset="1" stop-color="#10212e" />
     </linearGradient>
     <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#f3f5ff" />
       <stop offset=".55" stop-color="#b4a9ff" />
       <stop offset="1" stop-color="#72e8e4" />
     </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="#7166d7" stop-opacity=".26" />
+    <radialGradient id="atmosphere">
+      <stop stop-color="#7668ee" stop-opacity=".34" />
+      <stop offset=".58" stop-color="#3ebdc7" stop-opacity=".12" />
       <stop offset="1" stop-color="#61e6e1" stop-opacity="0" />
     </radialGradient>
-    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="7" result="blur" />
+    <radialGradient id="sphere" cx="32%" cy="24%" r="78%">
+      <stop stop-color="#efffff" stop-opacity=".98" />
+      <stop offset=".12" stop-color="#83eee8" stop-opacity=".93" />
+      <stop offset=".43" stop-color="#665fd0" stop-opacity=".93" />
+      <stop offset=".76" stop-color="#25234f" />
+      <stop offset="1" stop-color="#101426" />
+    </radialGradient>
+    <linearGradient id="orbital" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a994ff" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#75f4ef" stop-opacity=".95" />
+      <stop offset="1" stop-color="#b5a2ff" stop-opacity=".2" />
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
       <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
     </filter>
+    <filter id="soft-shadow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="20" />
+    </filter>
+    <clipPath id="sphere-clip"><circle cx="1215" cy="320" r="176" /></clipPath>
   </defs>
-  <rect width="1440" height="560" rx="32" fill="url(#background)" />
-  <ellipse cx="720" cy="274" rx="580" ry="330" fill="url(#halo)">
-    <animate attributeName="opacity" values=".62;1;.62" dur="8s" repeatCount="indefinite" />
+  <rect width="1600" height="640" rx="34" fill="url(#background)" />
+  <ellipse cx="1215" cy="320" rx="380" ry="330" fill="url(#atmosphere)">
+    <animate attributeName="opacity" values=".64;1;.64" dur="7s" repeatCount="indefinite" />
   </ellipse>
-  <g fill="none" stroke="#819ee8" stroke-opacity=".21" stroke-width="1.5">
-    <path d="M80 130 225 220 355 122 475 212 610 120 755 196 900 112 1045 205 1190 116 1360 196" />
-    <path d="M110 390 260 305 405 420 555 315 700 410 845 300 990 405 1140 302 1310 410" />
-    <path d="M225 220 260 305M355 122 405 420M475 212 555 315M610 120 700 410M755 196 845 300M900 112 990 405M1045 205 1140 302M1190 116 1310 410" />
+  <g fill="none" stroke="#8394d8" stroke-opacity=".11" stroke-width="1">
+    <path d="M0 508 540 330 1070 510 1600 328M0 545 540 367 1070 547 1600 365M0 582 540 404 1070 584 1600 402" />
+    <path d="m300 640 280-310m-30 310 280-310m30 310 280-310m30 310 280-310m30 310 280-310" />
   </g>
-  <g fill="#aeb8ff" filter="url(#soft-glow)">
-    <circle cx="80" cy="130" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="3.4s" repeatCount="indefinite" /></circle>
-    <circle cx="225" cy="220" r="4"><animate attributeName="opacity" values="1;.35;1" dur="4.2s" repeatCount="indefinite" /></circle>
-    <circle cx="355" cy="122" r="3"><animate attributeName="opacity" values=".35;1;.35" dur="3.8s" repeatCount="indefinite" /></circle>
-    <circle cx="475" cy="212" r="3"><animate attributeName="opacity" values="1;.3;1" dur="4.6s" repeatCount="indefinite" /></circle>
-    <circle cx="610" cy="120" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="3.6s" repeatCount="indefinite" /></circle>
-    <circle cx="755" cy="196" r="3"><animate attributeName="opacity" values="1;.35;1" dur="4.4s" repeatCount="indefinite" /></circle>
-    <circle cx="900" cy="112" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="3.2s" repeatCount="indefinite" /></circle>
-    <circle cx="1045" cy="205" r="3"><animate attributeName="opacity" values="1;.35;1" dur="4.8s" repeatCount="indefinite" /></circle>
-    <circle cx="1190" cy="116" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="3.9s" repeatCount="indefinite" /></circle>
-    <circle cx="1360" cy="196" r="3"><animate attributeName="opacity" values="1;.35;1" dur="4.3s" repeatCount="indefinite" /></circle>
-    <circle cx="110" cy="390" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="4.1s" repeatCount="indefinite" /></circle>
-    <circle cx="260" cy="305" r="4"><animate attributeName="opacity" values="1;.35;1" dur="3.5s" repeatCount="indefinite" /></circle>
-    <circle cx="405" cy="420" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="4.7s" repeatCount="indefinite" /></circle>
-    <circle cx="555" cy="315" r="4"><animate attributeName="opacity" values="1;.3;1" dur="3.7s" repeatCount="indefinite" /></circle>
-    <circle cx="700" cy="410" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="4.5s" repeatCount="indefinite" /></circle>
-    <circle cx="845" cy="300" r="4"><animate attributeName="opacity" values="1;.35;1" dur="3.3s" repeatCount="indefinite" /></circle>
-    <circle cx="990" cy="405" r="3"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite" /></circle>
-    <circle cx="1140" cy="302" r="4"><animate attributeName="opacity" values="1;.3;1" dur="4.9s" repeatCount="indefinite" /></circle>
-    <circle cx="1310" cy="410" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="3.6s" repeatCount="indefinite" /></circle>
+  <g fill="none" stroke="#93a2e8" stroke-opacity=".19" stroke-width="1.5">
+    <path d="M60 112 192 190 326 117 464 194 586 115 704 178" />
+    <path d="M80 450 224 372 342 462 478 371 620 455 724 390" />
+    <path d="m192 190 32 182m102-255 16 345m122-268 14 177m122-340 22 340" />
   </g>
-  <g transform="translate(128 188)">
-    <rect width="88" height="88" rx="25" fill="#101426" stroke="#a497ff" stroke-opacity=".65" stroke-width="2" />
-    <rect width="88" height="88" rx="25" fill="#9c8cff" fill-opacity=".12" />
-    <circle cx="44" cy="44" r="20" fill="none" stroke="#61e6e1" stroke-width="3" filter="url(#soft-glow)" />
-    <circle cx="44" cy="44" r="6" fill="#9c8cff" filter="url(#soft-glow)" />
-    <circle cx="44" cy="44" r="29" fill="none" stroke="#61e6e1" stroke-opacity=".55" stroke-dasharray="3 9">
-      <animateTransform attributeName="transform" type="rotate" from="0 44 44" to="360 44 44" dur="24s" repeatCount="indefinite" />
+  <g fill="#aeb8ff" filter="url(#glow)">
+    <circle cx="60" cy="112" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="3.4s" repeatCount="indefinite" /></circle>
+    <circle cx="192" cy="190" r="4"><animate attributeName="opacity" values="1;.35;1" dur="4.2s" repeatCount="indefinite" /></circle>
+    <circle cx="326" cy="117" r="3"><animate attributeName="opacity" values=".35;1;.35" dur="3.8s" repeatCount="indefinite" /></circle>
+    <circle cx="464" cy="194" r="3"><animate attributeName="opacity" values="1;.3;1" dur="4.6s" repeatCount="indefinite" /></circle>
+    <circle cx="586" cy="115" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="3.6s" repeatCount="indefinite" /></circle>
+    <circle cx="704" cy="178" r="3"><animate attributeName="opacity" values="1;.35;1" dur="4.4s" repeatCount="indefinite" /></circle>
+    <circle cx="80" cy="450" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="4.1s" repeatCount="indefinite" /></circle>
+    <circle cx="224" cy="372" r="4"><animate attributeName="opacity" values="1;.35;1" dur="3.5s" repeatCount="indefinite" /></circle>
+    <circle cx="342" cy="462" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="4.7s" repeatCount="indefinite" /></circle>
+    <circle cx="478" cy="371" r="4"><animate attributeName="opacity" values="1;.3;1" dur="3.7s" repeatCount="indefinite" /></circle>
+    <circle cx="620" cy="455" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="4.5s" repeatCount="indefinite" /></circle>
+  </g>
+
+  <ellipse cx="1215" cy="516" rx="205" ry="25" fill="#02040c" opacity=".8" filter="url(#soft-shadow)" />
+  <g>
+    <circle cx="1215" cy="320" r="176" fill="url(#sphere)" />
+    <circle cx="1215" cy="320" r="176" fill="none" stroke="#b6ffff" stroke-opacity=".52" stroke-width="1.5" />
+    <g clip-path="url(#sphere-clip)" fill="none" stroke-linecap="round">
+      <ellipse cx="1215" cy="320" rx="169" ry="55" stroke="#a9fbf5" stroke-opacity=".42" stroke-width="1.4" />
+      <ellipse cx="1215" cy="320" rx="169" ry="112" stroke="#a9fbf5" stroke-opacity=".25" stroke-width="1.2" />
+      <ellipse cx="1215" cy="320" rx="52" ry="174" stroke="#b7aaff" stroke-opacity=".53" stroke-width="1.5">
+        <animate attributeName="rx" values="52;166;52" dur="9s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="1215" cy="320" rx="112" ry="174" stroke="#7feae7" stroke-opacity=".42" stroke-width="1.2">
+        <animate attributeName="rx" values="112;18;112" dur="9s" repeatCount="indefinite" />
+      </ellipse>
+      <path d="M1040 320h350M1052 267h326M1052 373h326" stroke="#b7aaff" stroke-opacity=".2" />
+      <path d="M1075 190q140 128 280 0M1075 450q140-128 280 0" stroke="#d3ffff" stroke-opacity=".22" />
+    </g>
+    <ellipse cx="1152" cy="258" rx="61" ry="29" fill="#e6ffff" opacity=".12" transform="rotate(-36 1152 258)" />
+    <circle cx="1215" cy="320" r="185" fill="none" stroke="#79eee9" stroke-opacity=".24" stroke-width="1" />
+  </g>
+
+  <g fill="none" stroke="url(#orbital)" stroke-width="2">
+    <ellipse cx="1215" cy="320" rx="258" ry="91" transform="rotate(-24 1215 320)" />
+    <ellipse cx="1215" cy="320" rx="244" ry="70" transform="rotate(57 1215 320)" stroke-opacity=".45" />
+  </g>
+  <g>
+    <circle r="8" fill="#bffffb" filter="url(#glow)">
+      <animateMotion dur="12s" repeatCount="indefinite" path="M957 320a258 91 -24 1 0 516 0a258 91 -24 1 0-516 0" />
+    </circle>
+    <circle r="5" fill="#b5a2ff" filter="url(#glow)">
+      <animateMotion dur="16s" repeatCount="indefinite" path="M1215 76a70 244 57 1 0 0 488a70 244 57 1 0 0-488" />
     </circle>
   </g>
-  <text x="254" y="220" fill="#f3f5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="650" letter-spacing="3">AI_AGENT</text>
-  <text x="250" y="314" fill="url(#headline)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="750" letter-spacing="-4">Intelligence</text>
-  <text x="250" y="398" fill="url(#headline)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="750" letter-spacing="-4">in motion.</text>
-  <text x="256" y="450" fill="#a4abc3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing=".4">Thoughtful intelligence. Meaningful progress.</text>
-  <rect x="1180" y="480" width="154" height="34" rx="17" fill="#171b31" stroke="#9c8cff" stroke-opacity=".42" />
-  <circle cx="1200" cy="497" r="4" fill="#61e6e1" filter="url(#soft-glow)">
-    <animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite" />
+
+  <g transform="translate(132 144)">
+    <rect width="76" height="76" rx="22" fill="#101426" stroke="#a497ff" stroke-opacity=".65" stroke-width="2" />
+    <rect width="76" height="76" rx="22" fill="#9c8cff" fill-opacity=".12" />
+    <circle cx="38" cy="38" r="18" fill="none" stroke="#61e6e1" stroke-width="3" filter="url(#glow)" />
+    <circle cx="38" cy="38" r="6" fill="#9c8cff" filter="url(#glow)" />
+    <circle cx="38" cy="38" r="27" fill="none" stroke="#61e6e1" stroke-opacity=".58" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0 38 38" to="360 38 38" dur="18s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <text x="230" y="185" fill="#f3f5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="650" letter-spacing="3">AI_AGENT</text>
+  <text x="132" y="326" fill="url(#headline)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="750" letter-spacing="-4">Intelligence</text>
+  <text x="132" y="412" fill="url(#headline)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="750" letter-spacing="-4">in motion.</text>
+  <text x="138" y="463" fill="#a4abc3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing=".4">Thoughtful intelligence. Meaningful progress.</text>
+  <rect x="136" y="500" width="224" height="38" rx="19" fill="#171b31" stroke="#9c8cff" stroke-opacity=".45" />
+  <circle cx="158" cy="519" r="4" fill="#61e6e1" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite" />
   </circle>
-  <text x="1214" y="502" fill="#d3d4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1">LIVE CANVAS</text>
+  <text x="174" y="524" fill="#d3d4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.1">3D MOTION · LIVE SVG</text>
 </svg>

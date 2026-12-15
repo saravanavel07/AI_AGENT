@@ -43,14 +43,14 @@ Then visit [http://localhost:8000](http://localhost:8000).
 - Use the **Pause animation** button to stop or resume motion.
 - The animation honors the system's reduced-motion preference and pauses when the page is hidden.
 - The layout adapts to mobile, tablet, and desktop widths; interactive controls have visible keyboard focus.
-- The README banner is a scalable SVG with subtle motion, echoing the original mark in the page header.
+- The README banner is a high-resolution, scalable SVG with a 3D-inspired animated core, orbiting particles, and the original logo mark.
 
 ## 🗂️ Project structure
 
 ```text
 .
 ├── assets/
-│   ├── ai-agent-banner.svg   # Animated, scalable README banner
+│   ├── ai-agent-banner.svg   # High-resolution 3D-style animated README banner
 │   └── ai-agent-mark.svg     # Scalable project logo mark
 ├── index.html                # Complete landing page, styles, and animation
 └── README.md
