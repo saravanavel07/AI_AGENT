@@ -8,6 +8,7 @@
 ## Contents
 
 - [Overview](#overview)
+- [Live animation preview](#live-animation-preview)
 - [Technology stack](#technology-stack)
 - [Highlights](#highlights)
 - [Motion and accessibility](#motion-and-accessibility)
@@ -22,6 +23,16 @@
 
 > [!NOTE]
 > This repository contains the landing-page experience and visual concept. It does not include an AI model, API integration, account system, or backend service.
+
+## Live animation preview
+
+<div align="center">
+  <img src="assets/ai-agent-live-preview.gif" alt="Looping animated preview of the AI_AGENT particle field" width="100%" />
+  <br />
+  <sub>Looping preview of drifting particles and nearby connections, inspired by the page's Canvas animation.</sub>
+</div>
+
+GitHub README content cannot run the page's JavaScript or interactive Canvas directly. This embedded GIF provides an automatically looping preview; open `index.html` to use the live pause and play control.
 
 ## Technology stack
 
@@ -64,7 +75,7 @@
 
 <div align="center">
   <img src="assets/readme-particle-network.svg" alt="Animated particle-network illustration inspired by the landing page canvas animation" width="100%" />
-  <sub>Animated illustration of the particle-and-connection effect</sub>
+  <sub>Animated vector illustration of the particle-and-connection effect</sub>
 </div>
 
 ## Motion and accessibility
@@ -96,12 +107,13 @@ Any static server can be used instead. The repository has no package scripts or 
 ```text
 .
 ├── assets/
-│   ├── ai-agent-banner.svg       # Animated, high-resolution README banner
-│   ├── ai-agent-mark.svg         # Original project mark as a scalable SVG
+│   ├── ai-agent-banner.svg        # Animated, high-resolution README banner
+│   ├── ai-agent-live-preview.gif  # Auto-looping particle animation preview
+│   ├── ai-agent-mark.svg          # Original project mark as a scalable SVG
 │   ├── readme-particle-network.svg # Animated particle-network illustration
-│   └── readme-tech-flow.svg      # Animated browser technology flow
-├── index.html                    # Page structure, styles, and particle animation
-└── README.md                     # Project documentation
+│   └── readme-tech-flow.svg       # Animated browser technology flow
+├── index.html                     # Page structure, styles, and particle animation
+└── README.md                      # Project documentation
 ```
 
 ## Customization
