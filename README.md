@@ -63,7 +63,3 @@ Edit the copy and theme variables in the `<style>` block in `index.html`. The ca
 ## 🌐 Browser support
 
 Designed for current browsers supporting HTML5 Canvas, CSS custom properties, and modern JavaScript.
-
-## 📄 License
-
-No license has been specified for this project. Add a license file if you intend to grant reuse or distribution rights.
