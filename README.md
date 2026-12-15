@@ -48,6 +48,11 @@
 
 **Graphics and motion:** The browser's native Canvas 2D API renders the animated particle field. CSS keyframes provide page entrance, glow, and status-indicator effects. No additional graphics or animation library is used.
 
+<div align="center">
+  <img src="assets/readme-tech-flow.svg" alt="Animated diagram showing HTML structure, CSS styling, JavaScript behavior, and Canvas rendering working together" width="100%" />
+  <sub>How the page's browser-native layers work together</sub>
+</div>
+
 ## Highlights
 
 - **Particle network:** Softly glowing points drift across the page, with subtle lines connecting nearby particles.
@@ -57,11 +62,16 @@
 - **High-density rendering:** Canvas resolution follows the display pixel ratio, capped at 2 to limit rendering cost.
 - **Self-contained runtime:** Open the HTML page directly or serve it with any static file server; there is no installation step.
 
+<div align="center">
+  <img src="assets/readme-particle-network.svg" alt="Animated particle-network illustration inspired by the landing page canvas animation" width="100%" />
+  <sub>Animated illustration of the particle-and-connection effect</sub>
+</div>
+
 ## Motion and accessibility
 
 The canvas is decorative and marked as hidden from assistive technology. The motion button has an accessible name and pressed state, and keyboard users get a visible focus outline. The page uses semantic landmarks and headings, adapts its feature cards for smaller screens, and respects the system reduced-motion preference.
 
-The README's **1600 × 640 SVG banner** is a separate visual asset. It uses scalable vector artwork for a 3D-inspired animated core and orbiting particles; it does not add a 3D engine to the landing page itself.
+The README's **1600 × 640 SVG banner** is a separate visual asset. It uses scalable vector artwork for a 3D-inspired animated core and orbiting particles; it does not add a 3D engine to the landing page itself. The additional animated diagrams are also standalone SVG illustrations, not recordings of the page.
 
 ## Getting started
 
@@ -86,10 +96,12 @@ Any static server can be used instead. The repository has no package scripts or 
 ```text
 .
 ├── assets/
-│   ├── ai-agent-banner.svg   # Animated, high-resolution README banner
-│   └── ai-agent-mark.svg     # Original project mark as a scalable SVG
-├── index.html                # Page structure, styles, and particle animation
-└── README.md                 # Project documentation
+│   ├── ai-agent-banner.svg       # Animated, high-resolution README banner
+│   ├── ai-agent-mark.svg         # Original project mark as a scalable SVG
+│   ├── readme-particle-network.svg # Animated particle-network illustration
+│   └── readme-tech-flow.svg      # Animated browser technology flow
+├── index.html                    # Page structure, styles, and particle animation
+└── README.md                     # Project documentation
 ```
 
 ## Customization
