@@ -2,19 +2,16 @@
   <img src="assets/ai-agent-banner.svg" alt="AI_AGENT — thoughtful intelligence, built to move ideas forward" width="100%" />
   <br />
   <p><strong>A lightweight, responsive AI-inspired landing page with a living particle network.</strong></p>
-  <p>
-    <img src="https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="Vanilla JavaScript" />
-    <img src="https://img.shields.io/badge/Canvas-2D%20animation-7B61FF?style=for-the-badge" alt="Canvas 2D animation" />
-  </p>
 </div>
 
-## ✨ About
+## 🧰 Tech Stack
 
-**AI_AGENT** is a single-page experience built around a calm, modern visual identity. A softly animated canvas of particles and connecting lines brings the hero to life, while the responsive layout and accessible motion controls keep the page comfortable to use.
-
-## 🧰 Tech stack
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="Vanilla JavaScript" />
+  <img src="https://img.shields.io/badge/Canvas-2D%20animation-7B61FF?style=for-the-badge" alt="Canvas 2D animation" />
+</div>
 
 | Technology | Role |
 | --- | --- |
@@ -24,6 +21,10 @@
 | **HTML Canvas 2D** | High-DPI particle rendering and network connections |
 
 No framework, package installation, external font, or build step is required.
+
+## ✨ About
+
+**AI_AGENT** is a single-page experience built around a calm, modern visual identity. A softly animated canvas of particles and connecting lines brings the hero to life, while the responsive layout and accessible motion controls keep the page comfortable to use.
 
 ## 🚀 Run locally
 
