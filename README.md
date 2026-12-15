@@ -1,18 +1,33 @@
-# AI_AGENT
+<div align="center">
+  <img src="assets/ai-agent-banner.svg" alt="AI_AGENT — thoughtful intelligence, built to move ideas forward" width="100%" />
+  <br />
+  <p><strong>A lightweight, responsive AI-inspired landing page with a living particle network.</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+    <img src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="Vanilla JavaScript" />
+    <img src="https://img.shields.io/badge/Canvas-2D%20animation-7B61FF?style=for-the-badge" alt="Canvas 2D animation" />
+  </p>
+</div>
 
-A lightweight, responsive landing page for **AI_AGENT**, featuring an animated particle field and a polished, modern visual style. The experience is built with plain HTML, CSS, and JavaScript—no frameworks, package installation, or build step required.
+## ✨ About
 
-## Features
+**AI_AGENT** is a single-page experience built around a calm, modern visual identity. A softly animated canvas of particles and connecting lines brings the hero to life, while the responsive layout and accessible motion controls keep the page comfortable to use.
 
-- **Live particle animation:** A canvas-based field of softly glowing particles drifts across the hero section, with subtle connections between nearby points.
-- **Responsive layout:** The page adapts to mobile, tablet, and desktop screens.
-- **Motion-aware:** The animation respects the visitor's reduced-motion preference and pauses when the page is not visible.
-- **Accessible controls:** The particle animation can be paused or resumed with a clearly labeled button.
-- **Self-contained:** No external libraries, fonts, or runtime services are required.
+## 🧰 Tech stack
 
-## Run locally
+| Technology | Role |
+| --- | --- |
+| **HTML5** | Semantic page structure and accessible controls |
+| **CSS3** | Responsive layout, gradients, transitions, and motion effects |
+| **Vanilla JavaScript (ES6+)** | Particle simulation, animation controls, and page interactions |
+| **HTML Canvas 2D** | High-DPI particle rendering and network connections |
 
-Open `index.html` in a modern browser. Alternatively, serve the repository with any static web server, for example:
+No framework, package installation, external font, or build step is required.
+
+## 🚀 Run locally
+
+Open `index.html` in a modern browser, or start a local static server:
 
 ```bash
 python -m http.server 8000
@@ -20,19 +35,34 @@ python -m http.server 8000
 
 Then visit [http://localhost:8000](http://localhost:8000).
 
-## Project files
+## 🎇 Motion and accessibility
 
-- `index.html` — complete landing page, including its styles, particle animation, and interaction logic.
-- `README.md` — project overview and usage instructions.
+- A live canvas animation moves softly glowing particles and draws links between nearby points.
+- Canvas rendering adapts to high-density screens, with device-pixel-ratio scaling capped for performance.
+- Use the **Pause animation** button to stop or resume motion.
+- The animation honors the system's reduced-motion preference and pauses when the page is hidden.
+- The layout adapts to mobile, tablet, and desktop widths; interactive controls have visible keyboard focus.
+- The README banner is a scalable SVG with subtle motion, echoing the original mark in the page header.
 
-## Customize
+## 🗂️ Project structure
 
-Edit the copy and theme variables in the `<style>` block in `index.html`. The particle count and animation behavior are configured in the page's script; the pause button and reduced-motion support are included by default.
+```text
+.
+├── assets/
+│   ├── ai-agent-banner.svg   # Animated, scalable README banner
+│   └── ai-agent-mark.svg     # Scalable project logo mark
+├── index.html                # Complete landing page, styles, and animation
+└── README.md
+```
 
-## Browser support
+## 🎨 Customize
 
-Designed for current versions of browsers that support HTML5 Canvas, CSS custom properties, and modern JavaScript.
+Edit the copy and theme variables in the `<style>` block in `index.html`. The canvas particle count and movement are configured in the inline script. The logo and README banner are standalone SVG files in `assets/`.
 
-## License
+## 🌐 Browser support
+
+Designed for current browsers supporting HTML5 Canvas, CSS custom properties, and modern JavaScript.
+
+## 📄 License
 
 No license has been specified for this project. Add a license file if you intend to grant reuse or distribution rights.
