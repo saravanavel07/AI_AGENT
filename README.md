@@ -4,23 +4,30 @@
   <p><strong>A lightweight, responsive AI-inspired landing page with a living particle network.</strong></p>
 </div>
 
-## 🧰 Tech Stack
+## 🧰 Technology
 
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="Vanilla JavaScript" />
-  <img src="https://img.shields.io/badge/Canvas-2D%20animation-7B61FF?style=for-the-badge" alt="Canvas 2D animation" />
+  <img src="assets/ai-agent-mark.svg" alt="Original AI_AGENT logo mark" width="88" height="88" />
+  <p><strong>AI_AGENT · Core technologies</strong></p>
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5 logo" width="76" height="76" />
+        <br /><strong>HTML5</strong><br />Semantic page structure
+      </td>
+      <td align="center" width="33%">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3 logo" width="76" height="76" />
+        <br /><strong>CSS3</strong><br />Responsive visual system
+      </td>
+      <td align="center" width="33%">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript logo" width="76" height="76" />
+        <br /><strong>JavaScript ES6+</strong><br />Interactions and animation logic
+      </td>
+    </tr>
+  </table>
+  <p><strong>Graphics:</strong> Native Canvas 2D API for the animated particle network.</p>
+  <p><strong>Architecture:</strong> Dependency-free static page; no framework or build step.</p>
 </div>
-
-| Technology | Role |
-| --- | --- |
-| **HTML5** | Semantic page structure and accessible controls |
-| **CSS3** | Responsive layout, gradients, transitions, and motion effects |
-| **Vanilla JavaScript (ES6+)** | Particle simulation, animation controls, and page interactions |
-| **HTML Canvas 2D** | High-DPI particle rendering and network connections |
-
-No framework, package installation, external font, or build step is required.
 
 ## ✨ About
 
